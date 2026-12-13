@@ -1,9 +1,9 @@
 Package: DataTidy24TBVaccSexDiff
 Title: Processing data for Rodo (2019) TB vaccine candidate comparison paper
 Version: 1.14.1
-Authors@R: person("Miguel", "Rodo", , "miguel.rodo@uct.ac.za", role = c("aut",
-         "cre"))
-Maintainer: Miguel Rodo <miguel.rodo@uct.ac.za>
+Authors@R: person("Miguel J.", "Rodo", email = "miguel.rodo@outlook.com", role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0002-2036-4878"))
+Maintainer: Miguel J. Rodo <miguel.rodo@outlook.com>
 Description: Processing data for assessment of sex-associated differences in TB
          vaccine-induced Mtb-specific CD4 T cell responses.
 License: CC BY 4.0
