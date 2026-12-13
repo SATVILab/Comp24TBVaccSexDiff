@@ -5,7 +5,7 @@ bibentry(bibtype = "Misc",
          title = "Analysis24TBVaccSexDiffMemory: Assess if there are differences by sex in TB vaccine-induced immune responses",
          author = person(given = "Miguel",
                          family = "Rodo",
-                         email = "miguel.rodo@uct.ac.za"),
+                         email = "miguel.rodo@outlook.com"),
          url = "https://github.com/SATVILab/Analysis24TBVaccSexDiffMemory/#readme",
          abstract = "Assess if there are differences by sex in TB vaccine-induced immune responses",
          version = "0.0.0-1")

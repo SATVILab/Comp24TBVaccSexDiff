@@ -13,7 +13,7 @@ abstract: Assess if there are differences by sex in TB vaccine-induced immune re
 authors:
 - family-names: Rodo
   given-names: Miguel
-  email: miguel.rodo@uct.ac.za
+  email: miguel.rodo@outlook.com
 preferred-citation:
   type: generic
   title: 'Analysis24TBVaccSexDiffMemory: Assess if there are differences by sex in
@@ -21,7 +21,7 @@ preferred-citation:
   authors:
   - family-names: Rodo
     given-names: Miguel
-    email: miguel.rodo@uct.ac.za
+    email: miguel.rodo@outlook.com
   url: https://github.com/SATVILab/Analysis24TBVaccSexDiffMemory/#readme
   abstract: Assess if there are differences by sex in TB vaccine-induced immune responses
   version: 0.0.0-1
@@ -30,5 +30,5 @@ url: https://github.com/SATVILab/Analysis24TBVaccSexDiffMemory/#readme
 contact:
 - family-names: Rodo
   given-names: Miguel
-  email: miguel.rodo@uct.ac.za
+  email: miguel.rodo@outlook.com
 

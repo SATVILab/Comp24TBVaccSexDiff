@@ -20,7 +20,7 @@
       "@type": "Person",
       "givenName": "Miguel",
       "familyName": "Rodo",
-      "email": "miguel.rodo@uct.ac.za"
+      "email": "miguel.rodo@outlook.com"
     }
   ],
   "maintainer": [
@@ -28,7 +28,7 @@
       "@type": "Person",
       "givenName": "Miguel",
       "familyName": "Rodo",
-      "email": "miguel.rodo@uct.ac.za"
+      "email": "miguel.rodo@outlook.com"
     }
   ],
   "softwareRequirements": {
@@ -43,7 +43,7 @@
           "@type": "Person",
           "givenName": "Miguel",
           "familyName": "Rodo",
-          "email": "miguel.rodo@uct.ac.za"
+          "email": "miguel.rodo@outlook.com"
         }
       ],
       "name": "Analysis24TBVaccSexDiffMemory: Assess if there are differences by sex in TB vaccine-induced immune responses",
