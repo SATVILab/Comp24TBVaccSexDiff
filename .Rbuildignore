@@ -32,4 +32,5 @@
 ^_data_raw/other/
 ^_data_raw/other$
 # End of projr section
-
+^AGENTS\.md$
+^\.agents$
