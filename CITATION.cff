@@ -13,7 +13,7 @@ abstract: Detect differences in vaccine-induced responses by sex
 authors:
 - family-names: Rodo
   given-names: Miguel
-  email: miguel.rodo@uct.ac.za
+  email: miguel.rodo@outlook.com
 preferred-citation:
   type: generic
   title: 'Analysis24TBVaccSexDiffPeak: Detect differences in vaccine-induced responses
@@ -21,7 +21,7 @@ preferred-citation:
   authors:
   - family-names: Rodo
     given-names: Miguel
-    email: miguel.rodo@uct.ac.za
+    email: miguel.rodo@outlook.com
   url: https://github.com/SATVILab/Analysis24TBVaccSexDiffPeak/#readme
   abstract: Detect differences in vaccine-induced responses by sex
   version: 0.0.0-1
@@ -30,5 +30,5 @@ url: https://github.com/SATVILab/Analysis24TBVaccSexDiffPeak/#readme
 contact:
 - family-names: Rodo
   given-names: Miguel
-  email: miguel.rodo@uct.ac.za
+  email: miguel.rodo@outlook.com
 
