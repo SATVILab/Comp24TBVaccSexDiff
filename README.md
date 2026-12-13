@@ -15,7 +15,7 @@ compare vaccine-induced immune responses between males and females.
 For more information, please contact:
 - Thomas J. Scriba, thomas.scriba@uct.ac.za
 - Miguel J. Rodo:
-  - miguel.rodo@uct.ac.za
+  - miguel.rodo@outlook.com
   - miguel.rodo@outlook.com
 
 ## Links
