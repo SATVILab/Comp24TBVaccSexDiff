@@ -23,6 +23,6 @@ differences in TB vaccine-indcued responses
 To cite `Analysis24TBVaccSexDiffPeak` in publications use: @Misc{rodo,
 title = {Analysis24TBVaccSexDiffPeak: Detect differences in
 vaccine-induced responses by sex}, author = {Miguel Rodo}, url =
-{<https://github.com/SATVILab/Analysis24TBVaccSexDiffPeak/#readme>},
+{<https://github.com/SATVILab/Comp24TBVaccSexDiff/tree/analysis-peak#readme>},
 abstract = {Detect differences in vaccine-induced responses by sex},
 version = {0.0.0-1}, }

@@ -22,11 +22,11 @@ preferred-citation:
   - family-names: Rodo
     given-names: Miguel
     email: miguel.rodo@outlook.com
-  url: https://github.com/SATVILab/Analysis24TBVaccSexDiffPeak/#readme
+  url: https://github.com/SATVILab/Comp24TBVaccSexDiff/tree/analysis-peak#readme
   abstract: Detect differences in vaccine-induced responses by sex
   version: 0.0.0-1
-repository-code: https://github.com/SATVILab/Analysis24TBVaccSexDiffPeak
-url: https://github.com/SATVILab/Analysis24TBVaccSexDiffPeak/#readme
+repository-code: https://github.com/SATVILab/Comp24TBVaccSexDiff/tree/analysis-peak
+url: https://github.com/SATVILab/Comp24TBVaccSexDiff/tree/analysis-peak#readme
 contact:
 - family-names: Rodo
   given-names: Miguel

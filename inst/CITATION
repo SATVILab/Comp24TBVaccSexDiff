@@ -6,6 +6,6 @@ bibentry(bibtype = "Misc",
          author = person(given = "Miguel",
                          family = "Rodo",
                          email = "miguel.rodo@outlook.com"),
-         url = "https://github.com/SATVILab/Analysis24TBVaccSexDiffPeak/#readme",
+         url = "https://github.com/SATVILab/Comp24TBVaccSexDiff/tree/analysis-peak#readme",
          abstract = "Detect differences in vaccine-induced responses by sex",
          version = "0.0.0-1")

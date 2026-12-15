@@ -4,9 +4,9 @@
   "identifier": "Analysis24TBVaccSexDiffPeak",
   "description": "Detect differences in vaccine-induced responses by sex",
   "name": "Analysis24TBVaccSexDiffPeak: Detect differences in vaccine-induced responses by sex",
-  "relatedLink": "https://github.com/SATVILab/Analysis24TBVaccSexDiffPeak/#readme",
-  "codeRepository": "https://github.com/SATVILab/Analysis24TBVaccSexDiffPeak",
-  "issueTracker": "https://github.com/SATVILab/Analysis24TBVaccSexDiffPeak/issues",
+  "relatedLink": "https://github.com/SATVILab/Comp24TBVaccSexDiff/tree/analysis-peak#readme",
+  "codeRepository": "https://github.com/SATVILab/Comp24TBVaccSexDiff/tree/analysis-peak",
+  "issueTracker": "https://github.com/SATVILab/Comp24TBVaccSexDiff/issues",
   "license": "{{ License }}",
   "version": "0.0.0.1",
   "programmingLanguage": {
@@ -47,7 +47,7 @@
         }
       ],
       "name": "Analysis24TBVaccSexDiffPeak: Detect differences in vaccine-induced responses by sex",
-      "url": "https://github.com/SATVILab/Analysis24TBVaccSexDiffPeak/#readme"
+      "url": "https://github.com/SATVILab/Comp24TBVaccSexDiff/tree/analysis-peak#readme"
     }
   ]
 }
