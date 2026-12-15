@@ -10,6 +10,28 @@ analysis Git repos, and to configure the software environment
 via GitHub Codespaces, for the project
 compare vaccine-induced immune responses between males and females.
 
+## Clone the project
+
+Install [repos](https://github.com/MiguelRodo/repos) and authenticate Git
+with a GitHub account that can read the required repositories. Start in
+the directory where you want the compendium.
+
+```bash
+git clone --branch docs/branch-guide https://github.com/SATVILab/Comp24TBVaccSexDiff.git
+cd Comp24TBVaccSexDiff
+repos clone
+```
+
+If you already have this branch checked out, run only `repos clone` from
+the compendium root. Each line of [repos.list](repos.list) specifies a
+source and a folder directly inside this directory. The utility can add
+these folders to the local `.gitignore`. Open [EntireProject.code-workspace](EntireProject.code-workspace)
+in VS Code after cloning.
+
+The older `repos-to-clone.list` is for legacy setup scripts. Those
+scripts may create sibling checkouts. This workspace uses the nested
+folders created by `repos clone`. Existing sibling folders stay in place.
+
 ## Contact
 
 For more information, please contact:
@@ -36,9 +58,9 @@ For more information, please contact:
 
 ## Branch guide, December 2026
 
-Each study package has a separate branch in this compendium. Clone the
-ones you need into an empty parent directory. These commands preserve the
-sibling directory names used by the historical workspace.
+To clone individual checkouts manually, run the commands you need from
+the compendium root instead of running `repos clone`. Use an empty target
+folder for each checkout.
 
 ```bash
 git clone --branch data-tidy https://github.com/SATVILab/Comp24TBVaccSexDiff.git DataTidy24TBVaccSexDiff
@@ -57,7 +79,7 @@ remotes::install_github("SATVILab/Comp24TBVaccSexDiff", ref = "analysis-peak")
 remotes::install_github("SATVILab/Comp24TBVaccSexDiff", ref = "analysis-memory")
 ```
 
-The checkout lists, lockfiles and build scripts still contain historical
+Legacy checkout lists, lockfiles and build scripts still contain historical
 references. The examples above take precedence over legacy installation
 text. Git trees and DESCRIPTION files were checked without running code.
 

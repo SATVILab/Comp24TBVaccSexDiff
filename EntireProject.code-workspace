@@ -4,13 +4,13 @@
       "path": "."
     },
     {
-      "path": "../DataTidy24TBVaccSexDiff"
+      "path": "DataTidy24TBVaccSexDiff"
     },
     {
-      "path": "../Analysis24TBVaccSexDiffPeak"
+      "path": "Analysis24TBVaccSexDiffPeak"
     },
     {
-      "path": "../Analysis24TBVaccSexDiffMemory"
+      "path": "Analysis24TBVaccSexDiffMemory"
     }
   ]
 }
