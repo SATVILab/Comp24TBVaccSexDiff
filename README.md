@@ -17,7 +17,7 @@ with a GitHub account that can read the required repositories. Start in
 the directory where you want the compendium.
 
 ```bash
-git clone --branch docs/branch-guide https://github.com/SATVILab/Comp24TBVaccSexDiff.git
+git clone https://github.com/SATVILab/Comp24TBVaccSexDiff.git
 cd Comp24TBVaccSexDiff
 repos clone
 ```
@@ -28,9 +28,8 @@ source and a folder directly inside this directory. The utility can add
 these folders to the local `.gitignore`. Open [EntireProject.code-workspace](EntireProject.code-workspace)
 in VS Code after cloning.
 
-The older `repos-to-clone.list` is for legacy setup scripts. Those
-scripts may create sibling checkouts. This workspace uses the nested
-folders created by `repos clone`. Existing sibling folders stay in place.
+The legacy checkout list mirrors `repos.list`. Use `repos clone` at the
+compendium root to populate this workspace. Existing sibling folders stay in place.
 
 ## Contact
 
@@ -79,7 +78,7 @@ remotes::install_github("SATVILab/Comp24TBVaccSexDiff", ref = "analysis-peak")
 remotes::install_github("SATVILab/Comp24TBVaccSexDiff", ref = "analysis-memory")
 ```
 
-Legacy checkout lists, lockfiles and build scripts still contain historical
+Historical tags and archived snapshots still contain original
 references. The examples above take precedence over legacy installation
 text. Git trees and DESCRIPTION files were checked without running code.
 
@@ -99,14 +98,13 @@ remotes::install_github("MiguelRodo/VaccCompData", ref = "021d25021849322bf092a2
 ```
 
 Keep the historical comparator pin. The similarly named 2019 package
-has a different data tree. The existing registry and downstream analyses
-still use the original repositories.
+has a different data tree. The registry still uses the original data package.
 
 ### History and downloads
 
 Additional branches are under `preserved/<package-branch>/<old-branch>`.
 Original tags use `<package-branch>/<old-tag>`. See the
 [compendium releases](https://github.com/SATVILab/Comp24TBVaccSexDiff/releases)
-for downloads. Original repositories retain their historical releases.
+for downloads. Use the namespaced releases here for historical downloads.
 A private preservation copy is indexed in the maintainer's 2026
 github-archive project on Google Drive.
