@@ -6,8 +6,8 @@ Authors@R: person("Miguel J.", "Rodo", email = "miguel.rodo@outlook.com", role =
 Maintainer: Miguel J. Rodo <miguel.rodo@outlook.com>
 Description: Assess if there are differences by sex in TB vaccine-induced immune responses
 License: {{ License }}
-URL: https://github.com/SATVILab/Analysis24TBVaccSexDiffMemory/#readme
-BugReports: https://github.com/SATVILab/Analysis24TBVaccSexDiffMemory/issues
+URL: https://github.com/SATVILab/Comp24TBVaccSexDiff/tree/analysis-memory#readme
+BugReports: https://github.com/SATVILab/Comp24TBVaccSexDiff/issues
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.3.1

@@ -4,9 +4,9 @@
   "identifier": "Analysis24TBVaccSexDiffMemory",
   "description": "Assess if there are differences by sex in TB vaccine-induced immune responses",
   "name": "Analysis24TBVaccSexDiffMemory: Assess if there are differences by sex in TB vaccine-induced immune\n    responses",
-  "relatedLink": "https://github.com/SATVILab/Analysis24TBVaccSexDiffMemory/#readme",
-  "codeRepository": "https://github.com/SATVILab/Analysis24TBVaccSexDiffMemory",
-  "issueTracker": "\n    https://github.com/SATVILab/Analysis24TBVaccSexDiffMemory/issues",
+  "relatedLink": "https://github.com/SATVILab/Comp24TBVaccSexDiff/tree/analysis-memory#readme",
+  "codeRepository": "https://github.com/SATVILab/Comp24TBVaccSexDiff/tree/analysis-memory",
+  "issueTracker": "\n    https://github.com/SATVILab/Comp24TBVaccSexDiff/issues",
   "license": "{{ License }}",
   "version": "0.0.0.1",
   "programmingLanguage": {
@@ -47,7 +47,7 @@
         }
       ],
       "name": "Analysis24TBVaccSexDiffMemory: Assess if there are differences by sex in TB vaccine-induced immune responses",
-      "url": "https://github.com/SATVILab/Analysis24TBVaccSexDiffMemory/#readme"
+      "url": "https://github.com/SATVILab/Comp24TBVaccSexDiff/tree/analysis-memory#readme"
     }
   ]
 }

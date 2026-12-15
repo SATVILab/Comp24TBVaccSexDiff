@@ -22,11 +22,11 @@ preferred-citation:
   - family-names: Rodo
     given-names: Miguel
     email: miguel.rodo@outlook.com
-  url: https://github.com/SATVILab/Analysis24TBVaccSexDiffMemory/#readme
+  url: https://github.com/SATVILab/Comp24TBVaccSexDiff/tree/analysis-memory#readme
   abstract: Assess if there are differences by sex in TB vaccine-induced immune responses
   version: 0.0.0-1
-repository-code: https://github.com/SATVILab/Analysis24TBVaccSexDiffMemory
-url: https://github.com/SATVILab/Analysis24TBVaccSexDiffMemory/#readme
+repository-code: https://github.com/SATVILab/Comp24TBVaccSexDiff/tree/analysis-memory
+url: https://github.com/SATVILab/Comp24TBVaccSexDiff/tree/analysis-memory#readme
 contact:
 - family-names: Rodo
   given-names: Miguel

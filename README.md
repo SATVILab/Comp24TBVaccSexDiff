@@ -24,6 +24,6 @@ To cite `Analysis24TBVaccSexDiffMemory` in publications use: @Misc{rodo,
 title = {Analysis24TBVaccSexDiffMemory: Assess if there are differences
 by sex in TB vaccine-induced immune responses}, author = {Miguel Rodo},
 url =
-{<https://github.com/SATVILab/Analysis24TBVaccSexDiffMemory/#readme>},
+{<https://github.com/SATVILab/Comp24TBVaccSexDiff/tree/analysis-memory#readme>},
 abstract = {Assess if there are differences by sex in TB vaccine-induced
 immune responses}, version = {0.0.0-1}, }
