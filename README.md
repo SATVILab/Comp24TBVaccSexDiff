@@ -33,3 +33,58 @@ For more information, please contact:
   - `GITHUB_PAT`: PAT for GitHub
 - Open a GitHub Codespace, using the `bioc` devcontainer file
 - Start `R`, restore `R` packages and run `projr::projr_build_dev`
+
+## Branch guide, December 2026
+
+Each study package has a separate branch in this compendium. Clone the
+ones you need into an empty parent directory. These commands preserve the
+sibling directory names used by the historical workspace.
+
+```bash
+git clone --branch data-tidy https://github.com/SATVILab/Comp24TBVaccSexDiff.git DataTidy24TBVaccSexDiff
+git clone --branch analysis-peak https://github.com/SATVILab/Comp24TBVaccSexDiff.git Analysis24TBVaccSexDiffPeak
+git clone --branch analysis-memory https://github.com/SATVILab/Comp24TBVaccSexDiff.git Analysis24TBVaccSexDiffMemory
+```
+
+### R package installation
+
+```r
+# DataTidy24TBVaccSexDiff 1.14.1
+remotes::install_github("SATVILab/Comp24TBVaccSexDiff", ref = "data-tidy")
+# Analysis24TBVaccSexDiffPeak 0.1.1
+remotes::install_github("SATVILab/Comp24TBVaccSexDiff", ref = "analysis-peak")
+# Analysis24TBVaccSexDiffMemory 0.1.1
+remotes::install_github("SATVILab/Comp24TBVaccSexDiff", ref = "analysis-memory")
+```
+
+The checkout lists, lockfiles and build scripts still contain historical
+references. The examples above take precedence over legacy installation
+text. Git trees and DESCRIPTION files were checked without running code.
+
+### Pinned inputs
+
+Peak and Memory use different revisions of DataTidy24TBVaccSexDiff.
+Choose the appropriate line for the analysis. The older comparison scripts
+also use VaccCompData 0.1.0, which has its own data and preparation files.
+
+```r
+# Peak, version 1.14.0
+remotes::install_github("SATVILab/Comp24TBVaccSexDiff", ref = "1be3d7fe86b3a907a0cb385a17348b9c1f9090de")
+# Memory, version 1.14.1
+remotes::install_github("SATVILab/Comp24TBVaccSexDiff", ref = "786a4751f17726eb80657c2bca832c7709ba9b72")
+# Historical comparator
+remotes::install_github("MiguelRodo/VaccCompData", ref = "021d25021849322bf092a2fa78c83d27770dcfb2")
+```
+
+Keep the historical comparator pin. The similarly named 2019 package
+has a different data tree. The existing registry and downstream analyses
+still use the original repositories.
+
+### History and downloads
+
+Additional branches are under `preserved/<package-branch>/<old-branch>`.
+Original tags use `<package-branch>/<old-tag>`. See the
+[compendium releases](https://github.com/SATVILab/Comp24TBVaccSexDiff/releases)
+for downloads. Original repositories retain their historical releases.
+A private preservation copy is indexed in the maintainer's 2026
+github-archive project on Google Drive.
