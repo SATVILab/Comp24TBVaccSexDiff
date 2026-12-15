@@ -133,6 +133,7 @@ run_one_repo() {
     esac
   fi
 
+  if [ -n "$target_dir" ]; then folder="$target_dir"; fi
   if ! should_process "$folder"; then
     $VERBOSE && echo "Skipping $folder"
     return
@@ -141,7 +142,7 @@ run_one_repo() {
   # compute the repo directory as sibling under parent_dir
   local dest
   if [ -n "$target_dir" ]; then
-    dest="$parent_dir/$target_dir/$folder"
+    dest="$parent_dir/$target_dir"
   else
     dest="$parent_dir/$folder"
   fi

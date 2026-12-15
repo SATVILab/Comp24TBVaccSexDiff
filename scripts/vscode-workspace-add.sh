@@ -183,7 +183,7 @@ build_paths_list() {
     dir="$(basename "$repo_url_no_branch" .git)"
 
     if [ -n "$target_dir" ]; then
-      repo_path="$current_dir/$target_dir/$dir"
+      repo_path="$current_dir/$target_dir"
     else
       repo_path="$current_dir/$dir"
     fi

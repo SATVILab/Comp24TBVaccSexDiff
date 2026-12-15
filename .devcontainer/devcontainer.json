@@ -45,22 +45,6 @@
             "workflows": "write"
           }
         },
-        "SATVILab/Analysis24TBVaccSexDiffPeak": {
-          "permissions": {
-            "actions": "write",
-            "contents": "write",
-            "packages": "read",
-            "workflows": "write"
-          }
-        },
-        "SATVILab/Analysis24TBVaccSexDiffMemory": {
-          "permissions": {
-            "actions": "write",
-            "contents": "write",
-            "packages": "read",
-            "workflows": "write"
-          }
-        },
         "SATVILab/Analysis25TBVaccWBICSFlow": {
           "permissions": {
             "actions": "write",

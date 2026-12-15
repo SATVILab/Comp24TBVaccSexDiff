@@ -96,7 +96,8 @@ clone_one_repo() {
   # Destination directory
   local dest
   if [ -n "$target_dir" ]; then
-    dest="$start_dir/$target_dir"
+    dest="$start_dir"
+    repo_dir="$target_dir"
   else
     dest="$start_dir"
   fi
@@ -107,9 +108,9 @@ clone_one_repo() {
   # Clone or skip
   if [ ! -d "$repo_dir" ]; then
     if [ -n "$branch" ]; then
-      git clone -b "$branch" "$repo_url"
+      git clone -b "$branch" "$repo_url" "$repo_dir"
     else
-      git clone "$repo_url"
+      git clone "$repo_url" "$repo_dir"
     fi
   else
     echo "Already exists: $dest/$repo_dir"
